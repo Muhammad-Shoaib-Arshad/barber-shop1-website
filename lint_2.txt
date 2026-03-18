@@ -1,0 +1,16 @@
+
+> temp_app@0.1.0 lint
+> eslint
+
+
+C:\Users\mshoa\OneDrive\Desktop\HAIRCUT_W_!\src\app\book\page.tsx
+  18:56  error  `'` can be escaped with `&apos;`, `&lsquo;`, `&#39;`, `&rsquo;`  react/no-unescaped-entities
+
+C:\Users\mshoa\OneDrive\Desktop\HAIRCUT_W_!\src\app\contact\page.tsx
+  5:31  warning  'Clock' is defined but never used  @typescript-eslint/no-unused-vars
+
+C:\Users\mshoa\OneDrive\Desktop\HAIRCUT_W_!\src\app\services\page.tsx
+  65:44  warning  'itemIdx' is defined but never used  @typescript-eslint/no-unused-vars
+
+✖ 3 problems (1 error, 2 warnings)
+

@@ -1,0 +1,35 @@
+
+> temp_app@0.1.0 lint
+> eslint
+
+
+C:\Users\mshoa\OneDrive\Desktop\HAIRCUT_W_!\src\app\about\page.tsx
+  44:40  error  `'` can be escaped with `&apos;`, `&lsquo;`, `&#39;`, `&rsquo;`  react/no-unescaped-entities
+  47:58  error  `'` can be escaped with `&apos;`, `&lsquo;`, `&#39;`, `&rsquo;`  react/no-unescaped-entities
+
+C:\Users\mshoa\OneDrive\Desktop\HAIRCUT_W_!\src\app\book\page.tsx
+  18:56  error  `'` can be escaped with `&apos;`, `&lsquo;`, `&#39;`, `&rsquo;`  react/no-unescaped-entities
+
+C:\Users\mshoa\OneDrive\Desktop\HAIRCUT_W_!\src\app\contact\page.tsx
+  5:31  warning  'Clock' is defined but never used  @typescript-eslint/no-unused-vars
+
+C:\Users\mshoa\OneDrive\Desktop\HAIRCUT_W_!\src\app\services\page.tsx
+  65:44  warning  'itemIdx' is defined but never used  @typescript-eslint/no-unused-vars
+
+C:\Users\mshoa\OneDrive\Desktop\HAIRCUT_W_!\src\components\booking\BookingModal.tsx
+   7:10  warning  'Button' is defined but never used          @typescript-eslint/no-unused-vars
+  26:7   warning  'STEPS' is assigned a value but never used  @typescript-eslint/no-unused-vars
+
+C:\Users\mshoa\OneDrive\Desktop\HAIRCUT_W_!\src\components\booking\steps\Step1Service.tsx
+  2:10  warning  'motion' is defined but never used  @typescript-eslint/no-unused-vars
+
+C:\Users\mshoa\OneDrive\Desktop\HAIRCUT_W_!\src\components\booking\steps\Step5Success.tsx
+  22:80  error  `'` can be escaped with `&apos;`, `&lsquo;`, `&#39;`, `&rsquo;`  react/no-unescaped-entities
+  24:95  error  `'` can be escaped with `&apos;`, `&lsquo;`, `&#39;`, `&rsquo;`  react/no-unescaped-entities
+
+C:\Users\mshoa\OneDrive\Desktop\HAIRCUT_W_!\src\components\ui\button.tsx
+   4:18  warning  'HTMLMotionProps' is defined but never used  @typescript-eslint/no-unused-vars
+  41:21  error    Unexpected any. Specify a different type     @typescript-eslint/no-explicit-any
+
+✖ 12 problems (6 errors, 6 warnings)
+
